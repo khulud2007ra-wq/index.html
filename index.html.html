@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أمانك | وعيك يحميك</title>
+<style>
+:root{--navy:#101d3a;--blue:#2457d6;--cyan:#35c6c8;--ink:#18233b;--muted:#6d7890;--bg:#f5f8ff;--white:#fff;--line:#e5eaf4;--green:#168a69;--red:#d94b58;--shadow:0 18px 50px rgba(20,43,91,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}button,input,textarea{font:inherit}button{cursor:pointer;border:0}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:900;color:var(--navy);text-decoration:none}.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:23px;box-shadow:0 8px 18px #2457d633}.links{display:flex;gap:25px;align-items:center}.links a{color:#526078;text-decoration:none;font-size:14px;font-weight:700}.links a:hover{color:var(--blue)}.btn{padding:11px 20px;border-radius:12px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--blue);color:#fff;box-shadow:0 8px 18px #2457d633}.light{background:#edf2ff;color:var(--blue)}.menu{display:none;background:#edf2ff;color:var(--navy);font-size:23px;width:42px;height:42px;border-radius:12px}
+.hero{padding:76px 0 65px;background:radial-gradient(circle at 12% 20%,#dffbfa 0,transparent 28%),radial-gradient(circle at 90% 5%,#e5eaff 0,transparent 30%),linear-gradient(135deg,#f8faff,#f0f7ff);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e8f8f7;color:#137e80;border:1px solid #c9eeeb;border-radius:30px;padding:6px 13px;font-size:13px;font-weight:800}.hero h1{font-size:clamp(35px,5vw,58px);line-height:1.25;color:var(--navy);margin:18px 0}.hero h1 span{color:var(--blue)}.hero p{font-size:17px;color:var(--muted);max-width:570px;margin:0 0 25px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.trust{display:flex;gap:22px;margin-top:30px;color:#65718a;font-size:13px}.trust span:before{content:"✓";color:var(--green);font-weight:900;margin-left:7px}
+.visual{position:relative;min-height:360px;display:grid;place-items:center}.orb{width:280px;height:280px;border-radius:50%;background:linear-gradient(145deg,#dffbfa,#dce6ff);display:grid;place-items:center;box-shadow:inset 0 0 50px #fff,0 30px 60px #234c9920}.shield{width:150px;height:175px;background:linear-gradient(145deg,var(--blue),#142f70);clip-path:polygon(50% 0,94% 17%,88% 68%,50% 100%,12% 68%,6% 17%);display:grid;place-items:center;color:white;font-size:70px;filter:drop-shadow(0 12px 15px #183b8c55)}.float-card{position:absolute;background:white;padding:13px 17px;border-radius:15px;box-shadow:var(--shadow);font-size:13px;font-weight:800}.float-card small{display:block;color:var(--muted);font-weight:500}.fc1{top:38px;right:0}.fc2{bottom:36px;left:0}
+section{padding:75px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:32px;color:var(--navy);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.scan-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:25px;align-items:stretch}.info-panel,.scan-panel,.feature,.step,.contact-card{background:white;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.info-panel{padding:28px;background:linear-gradient(145deg,#14264b,#1e3b76);color:white}.info-panel h3{font-size:24px;margin:0 0 12px}.info-panel p{color:#d0dcf5;font-size:14px}.info-list{list-style:none;padding:0;margin:25px 0 0}.info-list li{margin:13px 0;color:#e9f0ff;font-size:14px}.info-list li:before{content:"✓";color:#5ce0d4;margin-left:10px;font-weight:bold}.scan-panel{padding:28px}.scan-panel h3{margin:0 0 5px;color:var(--navy);font-size:22px}.scan-panel>p{margin:0 0 17px;color:var(--muted);font-size:14px}label{display:block;font-size:14px;font-weight:800;margin-bottom:8px}textarea,input{width:100%;border:1px solid #dce3ef;border-radius:13px;padding:14px;outline:none;background:#fbfcff;color:var(--ink)}textarea{min-height:130px;resize:vertical}textarea:focus,input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2457d61a}.scan-actions{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}.result{display:none;margin-top:18px;padding:16px;border-radius:14px;font-size:14px}.result.show{display:block}.result.safe{background:#e9f8f2;border:1px solid #bce9d7;color:#12694e}.result.warn{background:#fff3e7;border:1px solid #f5d3a9;color:#8a4c0c}.result strong{display:block;font-size:16px;margin-bottom:4px}.hint{font-size:12px;color:var(--muted);margin-top:10px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:24px}.feature-icon{width:48px;height:48px;border-radius:15px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-size:24px}.feature h3{margin:15px 0 5px;color:var(--navy)}.feature p{margin:0;color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px}.num{width:34px;height:34px;border-radius:11px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:900}.step h3{margin:12px 0 5px}.step p{margin:0;color:var(--muted);font-size:14px}
+.faq{max-width:800px;margin:auto}.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;overflow:hidden}.faq-q{width:100%;background:white;text-align:right;padding:17px 20px;font-weight:800;color:var(--navy);display:flex;justify-content:space-between;align-items:center}.faq-a{display:none;padding:0 20px 18px;color:var(--muted);font-size:14px}.faq-item.open .faq-a{display:block}.faq-item.open .plus{transform:rotate(45deg)}.plus{font-size:23px;color:var(--blue);transition:.2s}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.contact-card{padding:25px}.contact-card p{color:var(--muted);font-size:14px}.field{margin:13px 0}.success{display:none;background:#e9f8f2;color:#12694e;padding:12px;border-radius:12px;margin-top:12px;font-size:14px}
+footer{background:#101d3a;color:#dce6fb;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}.foot small{color:#9eafd0}
+.modal-backdrop{display:none;position:fixed;inset:0;background:#08142dcc;z-index:50;place-items:center;padding:20px}.modal-backdrop.show{display:grid}.modal{background:white;border-radius:20px;padding:28px;width:min(420px,100%);box-shadow:var(--shadow)}.modal h3{margin-top:0;color:var(--navy)}.modal .field{margin:12px 0}.close{float:left;background:#edf2ff;color:var(--blue);border-radius:9px;width:32px;height:32px;font-size:20px}
+.toast{position:fixed;bottom:22px;left:22px;background:#14264b;color:white;padding:12px 18px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:70;font-size:14px}.toast.show{display:block}
+@media(max-width:800px){.links{display:none;position:absolute;top:76px;right:0;left:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.scan-wrap,.contact-grid{grid-template-columns:1fr}.hero{padding:55px 0}.visual{min-height:300px}.orb{width:230px;height:230px}.shield{width:125px;height:150px}.features,.steps{grid-template-columns:1fr}.section-head h2{font-size:27px}section{padding:55px 0}.trust{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home"><span class="brand-mark">⌑</span> أمانك</a>
+  <nav class="links" id="navLinks"><a href="#home">الرئيسية</a><a href="#scan">افحص رسالة</a><a href="#features">خدماتنا</a><a href="#tips">نصائح الأمان</a><a href="#contact">تواصل معنا</a></nav>
+  <button class="btn primary" onclick="openModal()">دخول المستخدم</button>
+  <button class="menu" onclick="toggleMenu()" aria-label="فتح القائمة">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <span class="eyebrow">● منصة للتوعية والحماية الرقمية</span>
+   <h1>خلك واعي.. <span>وخلك بأمان</span></h1>
+   <p>أمانك يساعدك تتعرّف على أساليب الاحتيال الإلكتروني، وتفحص الرسائل المشبوهة، وتتخذ قرارات رقمية أكثر أمانًا.</p>
+   <div class="hero-actions"><a class="btn primary" href="#scan">افحص رسالة الآن ←</a><a class="btn light" href="#features">اكتشف خدماتنا</a></div>
+   <div class="trust"><span>وعي رقمي أسهل</span><span>خطوات واضحة</span><span>خصوصيتك أولاً</span></div>
+  </div>
+  <div class="visual" aria-label="رمز درع الحماية"><div class="orb"><div class="shield">✓</div></div><div class="float-card fc1">حماية رقمية<small>ابدأ بالتحقق قبل الضغط</small></div><div class="float-card fc2">وعي + انتباه<small>قرارك يصنع الفرق</small></div></div>
+ </div>
+</section>
+<section id="scan">
+ <div class="container">
+  <div class="section-head"><h2>هل الرسالة مشبوهة؟</h2><p>انسخ نص الرسالة هنا، وسيساعدك الفحص التجريبي على ملاحظة بعض مؤشرات الاحتيال.</p></div>
+  <div class="scan-wrap">
+   <div class="info-panel"><h3>لا تستعجل بالضغط</h3><p>قد تبدو رسائل الاحتيال حقيقية، وتستخدم أسماء جهات معروفة أو عبارات مستعجلة لإقناعك بالتفاعل.</p><ul class="info-list"><li>تحقق من عنوان المرسل والرابط.</li><li>لا تشارك كلمات المرور أو رموز التحقق.</li><li>تواصل مع الجهة من موقعها الرسمي.</li></ul></div>
+   <div class="scan-panel"><h3>فحص نص الرسالة</h3><p>ضع نص الرسالة التي وصلتك في المربع التالي.</p><label for="message">نص الرسالة</label><textarea id="message" placeholder="مثال: تم إيقاف حسابك، اضغط على الرابط لتحديث بياناتك..."></textarea><div class="scan-actions"><button class="btn primary" onclick="scanMessage()">ابدأ الفحص</button><button class="btn light" onclick="clearScan()">مسح النص</button></div><div class="result" id="scanResult" role="status"></div><div class="hint">تنبيه: هذا فحص توعوي تجريبي، ولا يؤكد سلامة الرسائل أو الروابط بشكل قطعي. لا تلصق أي بيانات شخصية أو رموز تحقق.</div></div>
+  </div>
+ </div>
+</section>
+<section id="features" style="background:#fff">
+ <div class="container"><div class="section-head"><h2>كيف يساعدك أمانك؟</h2><p>أدوات ومعلومات مبسطة تساعدك على التعامل بوعي مع العالم الرقمي.</p></div>
+ <div class="features">
+  <article class="feature"><div class="feature-icon">⌕</div><h3>فحص الرسائل</h3><p>ملاحظة الكلمات والعبارات التي قد تشير إلى محاولة احتيال أو استدراج.</p></article>
+  <article class="feature"><div class="feature-icon">◈</div><h3>التوعية الرقمية</h3><p>تعرف على أشهر أساليب الاحتيال وكيف تتجنب الوقوع فيها.</p></article>
+  <article class="feature"><div class="feature-icon">⚑</div><h3>الإبلاغ عن الاشتباه</h3><p>دوّن تفاصيل الحالة المشتبه بها لتكون جاهزًا عند التواصل مع الجهة المختصة.</p></article>
+ </div></div>
+</section>
+<section id="tips">
+ <div class="container"><div class="section-head"><h2>خطوات بسيطة تحميك</h2><p>اجعل هذه العادات جزءًا من استخدامك اليومي للإنترنت.</p></div>
+ <div class="steps"><article class="step"><span class="num">1</span><h3>تحقق من المصدر</h3><p>تأكد من هوية المرسل ولا تعتمد على الاسم الظاهر فقط.</p></article><article class="step"><span class="num">2</span><h3>افحص الرابط</h3><p>انتبه للأخطاء الإملائية والنطاقات الغريبة، ولا تفتح الروابط غير المتوقعة.</p></article><article class="step"><span class="num">3</span><h3>احمِ بياناتك</h3><p>لا تشارك كلمة المرور أو رمز التحقق مع أي شخص.</p></article></div>
+ </div>
+</section>
+<section style="background:#fff">
+ <div class="container"><div class="section-head"><h2>الأسئلة الشائعة</h2><p>إجابات مختصرة عن استخدام منصة أمانك.</p></div>
+ <div class="faq">
+  <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">هل الفحص يضمن أن الرسالة آمنة؟ <span class="plus">＋</span></button><div class="faq-a">لا. الفحص الموجود في هذا النموذج تجريبي وتوعوي فقط، وقد لا يكتشف كل أساليب الاحتيال. تحقّق دائمًا من الجهة عبر قنواتها الرسمية.</div></div>
+  <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">ماذا أفعل إذا شككت في رسالة؟ <span class="plus">＋</span></button><div class="faq-a">لا تضغط على الروابط ولا ترسل بياناتك. تواصل مع الجهة المعنية باستخدام موقعها أو رقمها الرسمي.</div></div>
+  <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">هل أحتاج إلى مشاركة بياناتي؟ <span class="plus">＋</span></button><div class="faq-a">لا تكتب كلمات المرور أو رموز التحقق أو أرقام البطاقات في نموذج الفحص.</div></div>
+ </div></div>
+</section>
+<section id="contact">
+ <div class="container"><div class="section-head"><h2>شاركنا استفسارك</h2><p>يسعدنا استقبال ملاحظاتك واقتراحاتك حول تجربة أمانك.</p></div>
+ <div class="contact-grid"><div class="contact-card"><h3>خلّنا نسمع منك</h3><p>استخدم النموذج لإرسال رسالة تجريبية. في هذه النسخة، ستظهر لك رسالة تأكيد داخل الموقع دون إرسال البيانات إلى خادم.</p><p>✉️ البريد: hello@amanak.example</p><p>◷ متاحون لخدمتك عبر قنوات المشروع</p></div>
+ <form class="contact-card" onsubmit="sendContact(event)"><div class="field"><label for="name">الاسم</label><input id="name" required placeholder="اكتب اسمك"></div><div class="field"><label for="email">البريد الإلكتروني</label><input id="email" type="email" required placeholder="name@example.com"></div><div class="field"><label for="subject">رسالتك</label><textarea id="subject" required placeholder="اكتب استفسارك هنا" style="min-height:95px"></textarea></div><button class="btn primary" type="submit">إرسال الرسالة</button><div class="success" id="contactSuccess">تم استلام رسالتك تجريبيًا. شكرًا لتواصلك مع أمانك.</div></form></div>
+ </div>
+</section>
+</main>
+<footer><div class="container foot"><a class="brand" href="#home" style="color:white"><span class="brand-mark">⌑</span> أمانك</a><small>© 2026 أمانك — وعيك يحميك</small><small>منصة توعوية للأمان الرقمي</small></div></footer>
+<div class="modal-backdrop" id="loginModal" onclick="backdropClose(event)"><div class="modal"><button class="close" onclick="closeModal()">×</button><h3>مرحبًا بك في أمانك</h3><p style="color:var(--muted);font-size:14px">واجهة دخول تجريبية للمشروع.</p><form onsubmit="login(event)"><div class="field"><label for="loginEmail">البريد الإلكتروني</label><input id="loginEmail" type="email" required placeholder="name@example.com"></div><div class="field"><label for="loginPass">كلمة المرور</label><input id="loginPass" type="password" required minlength="4" placeholder="أدخل كلمة المرور"></div><button class="btn primary" style="width:100%" type="submit">دخول</button></form></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+function scanMessage(){
+ const text=document.getElementById('message').value.trim(), box=document.getElementById('scanResult');
+ if(!text){box.className='result show warn';box.innerHTML='<strong>أدخل نص الرسالة أولاً</strong>اكتب نصًا حتى نتمكن من مراجعته.';return}
+ const flags=['اضغط','الرابط','تحديث بيانات','تم إيقاف','إيقاف حساب','اربح','جائزة','فوراً','فورا','رمز التحقق','كلمة المرور','حسابك البنكي','مبروك','تحويل'];
+ const hits=flags.filter(word=>text.toLowerCase().includes(word.toLowerCase()));
+ if(hits.length){box.className='result show warn';box.innerHTML='<strong>توجد مؤشرات تستحق الانتباه</strong>لاحظنا عبارات مثل: '+hits.join('، ')+'. لا تضغط على أي رابط، وتحقق من المرسل عبر القنوات الرسمية.'}
+ else{box.className='result show safe';box.innerHTML='<strong>لم تظهر مؤشرات شائعة في النص</strong>هذا لا يعني أن الرسالة آمنة. تحقق من المرسل والروابط ولا تشارك بياناتك الحساسة.'}
+}
+function clearScan(){document.getElementById('message').value='';const r=document.getElementById('scanResult');r.className='result';r.textContent=''}
+function toggleFaq(button){button.parentElement.classList.toggle('open')}
+function openModal(){document.getElementById('loginModal').classList.add('show')}
+function closeModal(){document.getElementById('loginModal').classList.remove('show')}
+function backdropClose(e){if(e.target.id==='loginModal')closeModal()}
+function login(e){e.preventDefault();closeModal();showToast('تم تسجيل الدخول بشكل تجريبي. اربط الواجهة بنظام حسابات لإضافة دخول حقيقي.')}
+function sendContact(e){e.preventDefault();document.getElementById('contactSuccess').style.display='block';e.target.reset()}
+let toastTimer;
+function showToast(message){const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),4200)}
+</script>
+</body>
+</html>
